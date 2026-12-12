@@ -5,13 +5,12 @@
 }
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   background-color: #f4f5f7;
   color: #333;
-  min-height: 100vh;
 }
 
-.app-layout {
+.container {
   display: flex;
   align-items: flex-start;
   max-width: 1100px;
@@ -22,18 +21,17 @@ body {
 .todo-panel {
   width: 480px;
   min-height: 100vh;
-  background-color: #ffffff;
+  background-color: #fff;
   border-left: 1px solid #e0e0e0;
   border-right: 1px solid #e0e0e0;
   padding: 28px 0;
-  flex-shrink: 0;
 }
 
 .panel-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0 24px 20px 24px;
+  padding: 0 24px 20px;
 }
 
 .panel-header h1 {
@@ -43,7 +41,7 @@ body {
 }
 
 .btn-add {
-  display: inline-flex;
+  display: flex;
   align-items: center;
   gap: 8px;
   background: none;
@@ -51,7 +49,6 @@ body {
   color: #666;
   font-size: 14px;
   cursor: pointer;
-  transition: color 0.2s;
 }
 
 .btn-add:hover {
@@ -69,7 +66,6 @@ body {
   border-radius: 3px;
   font-weight: bold;
   font-size: 14px;
-  line-height: 1;
 }
 
 .task-list {
@@ -81,7 +77,7 @@ body {
   align-items: center;
   justify-content: space-between;
   padding: 12px 24px;
-  background-color: #ffffff;
+  background-color: #fff;
   border-top: 1px solid #f0f0f0;
 }
 
@@ -96,23 +92,14 @@ body {
 .task-left {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   flex: 1;
-  min-width: 0;
 }
 
 .task-checkbox {
   width: 16px;
   height: 16px;
-  accent-color: #616161;
   cursor: pointer;
-  flex-shrink: 0;
-}
-
-.task-priority {
-  display: inline-flex;
-  align-items: center;
-  flex-shrink: 0;
 }
 
 .task-text {
@@ -128,8 +115,7 @@ body {
 
 .task-actions {
   display: flex;
-  align-items: center;
-  gap: 12px;
+  gap: 10px;
   margin-left: 12px;
 }
 
@@ -137,15 +123,14 @@ body {
   background: none;
   border: none;
   cursor: pointer;
-  color: #757575;
-  display: inline-flex;
-  align-items: center;
+  font-size: 15px;
   padding: 2px;
-  transition: color 0.2s;
+  filter: grayscale(100%);
+  opacity: 0.65;
 }
 
 .icon-btn:hover {
-  color: #212121;
+  opacity: 1;
 }
 
 .task-card {
@@ -160,15 +145,15 @@ body {
   display: none;
 }
 
-.card-inner {
-  background-color: #ffffff;
+.card-content {
+  background-color: #fff;
   border: 1px solid #e0e0e0;
   border-radius: 0 12px 12px 0;
   padding: 28px 32px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
 }
 
-.card-inner h2 {
+.card-content h2 {
   font-size: 18px;
   font-weight: 600;
   margin-bottom: 16px;
@@ -186,32 +171,31 @@ body {
   margin-bottom: 6px;
 }
 
-.form-group input[type="text"] {
+.form-group input[type='text'] {
   width: 100%;
   padding: 8px 12px;
   font-size: 14px;
   border: 1px solid #bdbdbd;
-  border-radius: 3px;
+  border-radius: 4px;
   outline: none;
 }
 
-.form-group input[type="text"]:focus {
+.form-group input[type='text']:focus {
   border-color: #3b78e7;
 }
 
 .checkbox-label {
-  display: inline-flex !important;
+  display: flex;
   align-items: center;
   gap: 8px;
   cursor: pointer;
-  color: #444 !important;
-  font-size: 13px !important;
+  color: #444;
+  font-size: 13px;
 }
 
-.checkbox-label input[type="checkbox"] {
+.checkbox-label input {
   width: 16px;
   height: 16px;
-  accent-color: #616161;
   cursor: pointer;
 }
 
@@ -222,16 +206,15 @@ body {
 }
 
 .btn {
-  padding: 8px 28px;
+  padding: 8px 24px;
   border-radius: 20px;
   font-size: 14px;
   cursor: pointer;
-  transition: all 0.2s;
 }
 
 .btn-primary {
   background-color: #3b78e7;
-  color: #ffffff;
+  color: #fff;
   border: 1px solid #3b78e7;
 }
 
@@ -240,7 +223,7 @@ body {
 }
 
 .btn-secondary {
-  background-color: #ffffff;
+  background-color: #fff;
   color: #555;
   border: 1px solid #9e9e9e;
 }

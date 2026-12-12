@@ -3,25 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/src/style.css" />
     <title>Список задач</title>
   </head>
   <body>
-    <div class="app-layout">
-      <main class="todo-panel">
-        <header class="panel-header">
+    <div class="container">
+      <div class="todo-panel">
+        <div class="panel-header">
           <h1>Список задач</h1>
           <button id="add-task-btn" class="btn-add" type="button">
             <span class="plus-icon">+</span>
             <span>Добавить</span>
           </button>
-        </header>
+        </div>
 
         <ul id="task-list" class="task-list"></ul>
-      </main>
+      </div>
 
-      <aside id="task-card" class="task-card">
-        <div class="card-inner">
+      <div id="task-card" class="task-card hidden">
+        <div class="card-content">
           <h2>Карточка задачи</h2>
 
           <form id="task-form">
@@ -35,13 +34,10 @@
               />
             </div>
 
-            <div class="form-group checkbox-group">
+            <div class="form-group">
               <label class="checkbox-label">
                 <input type="checkbox" id="priority-checkbox" />
-                <span>Высокий приоритет</span>
-                <svg class="bolt-icon" viewBox="0 0 24 24" width="14" height="14">
-                  <path fill="#e53935" d="M13 2L3 14h7v8l10-12h-7z" />
-                </svg>
+                <span>Высокий приоритет ⚡</span>
               </label>
             </div>
 
@@ -53,7 +49,7 @@
             </div>
           </form>
         </div>
-      </aside>
+      </div>
     </div>
 
     <script type="module" src="/src/main.ts"></script>
