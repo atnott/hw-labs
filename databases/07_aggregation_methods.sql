@@ -4,7 +4,7 @@ select count(*) from clients; -- 378
 
 -- б) количество клиентов старше 1990 года
 select count(*) from clients
-where year(dbirth) > 1990; -- 44
+where year(dbirth) < 1990; -- 332
 
 -- в) количество клиентов с именем Thomas, Barbara, Willie (по каждому из имен);
 select name, count(*) from clients
